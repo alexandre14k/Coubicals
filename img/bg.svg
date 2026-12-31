@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1366"
+   height="768"
+   viewBox="0 0 1366 768"
+   role="img"
+   aria-labelledby="title"
+   version="1.1"
+   id="svg137"
+   sodipodi:docname="bg.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs141" />
+  <sodipodi:namedview
+     id="namedview139"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="1.046875"
+     inkscape:cx="682.98507"
+     inkscape:cy="384"
+     inkscape:window-width="1920"
+     inkscape:window-height="1008"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg137" />
+  <title
+     id="title">Angled wireframe geometric blocks on forest green</title>
+  <rect
+     width="1366"
+     height="768"
+     fill="#33644b"
+     id="rect3"
+     style="fill:#303030;fill-opacity:1" />
+  <g
+     fill="none"
+     stroke="#d9e9df"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="g135">
+    <g
+       stroke-width="1.35"
+       id="g29">
+      <path
+         d="M 750.03 248.51 L 750.03 152.72"
+         opacity="0.223"
+         id="path5" />
+      <path
+         d="M 750.03 248.51 L 690.29 302.07"
+         opacity="0.223"
+         id="path7" />
+      <path
+         d="M 750.03 248.51 L 841.71 289.72"
+         opacity="0.223"
+         id="path9" />
+      <path
+         d="M 750.03 152.72 L 690.29 206.28"
+         opacity="0.530"
+         id="path11" />
+      <path
+         d="M 750.03 152.72 L 841.71 193.93"
+         opacity="0.530"
+         id="path13" />
+      <path
+         d="M 690.29 302.07 L 690.29 206.28"
+         opacity="0.530"
+         id="path15" />
+      <path
+         d="M 690.29 302.07 L 781.97 343.27"
+         opacity="0.530"
+         id="path17" />
+      <path
+         d="M 690.29 206.28 L 781.97 247.49"
+         opacity="0.530"
+         id="path19" />
+      <path
+         d="M 841.71 289.72 L 841.71 193.93"
+         opacity="0.530"
+         id="path21" />
+      <path
+         d="M 841.71 289.72 L 781.97 343.27"
+         opacity="0.530"
+         id="path23" />
+      <path
+         d="M 841.71 193.93 L 781.97 247.49"
+         opacity="0.530"
+         id="path25" />
+      <path
+         d="M 781.97 343.27 L 781.97 247.49"
+         opacity="0.530"
+         id="path27" />
+    </g>
+    <g
+       stroke-width="1.25"
+       id="g55">
+      <path
+         d="M 1182.38 176.38 L 1182.38 106.62"
+         opacity="0.197"
+         id="path31" />
+      <path
+         d="M 1182.38 176.38 L 1138.88 215.38"
+         opacity="0.197"
+         id="path33" />
+      <path
+         d="M 1182.38 176.38 L 1249.12 206.38"
+         opacity="0.197"
+         id="path35" />
+      <path
+         d="M 1182.38 106.62 L 1138.88 145.62"
+         opacity="0.470"
+         id="path37" />
+      <path
+         d="M 1182.38 106.62 L 1249.12 136.62"
+         opacity="0.470"
+         id="path39" />
+      <path
+         d="M 1138.88 215.38 L 1138.88 145.62"
+         opacity="0.470"
+         id="path41" />
+      <path
+         d="M 1138.88 215.38 L 1205.62 245.38"
+         opacity="0.470"
+         id="path43" />
+      <path
+         d="M 1138.88 145.62 L 1205.62 175.62"
+         opacity="0.470"
+         id="path45" />
+      <path
+         d="M 1249.12 206.38 L 1249.12 136.62"
+         opacity="0.470"
+         id="path47" />
+      <path
+         d="M 1249.12 206.38 L 1205.62 245.38"
+         opacity="0.470"
+         id="path49" />
+      <path
+         d="M 1249.12 136.62 L 1205.62 175.62"
+         opacity="0.470"
+         id="path51" />
+      <path
+         d="M 1205.62 245.38 L 1205.62 175.62"
+         opacity="0.470"
+         id="path53" />
+    </g>
+    <g
+       stroke-width="1.7"
+       id="g81">
+      <path
+         d="M 949.23 380.02 L 949.23 189.38"
+         opacity="0.370"
+         id="path57" />
+      <path
+         d="M 949.23 380.02 L 830.33 486.62"
+         opacity="0.370"
+         id="path59" />
+      <path
+         d="M 949.23 380.02 L 1131.67 462.02"
+         opacity="0.370"
+         id="path61" />
+      <path
+         d="M 949.23 189.38 L 830.33 295.98"
+         opacity="0.880"
+         id="path63" />
+      <path
+         d="M 949.23 189.38 L 1131.67 271.38"
+         opacity="0.880"
+         id="path65" />
+      <path
+         d="M 830.33 486.62 L 830.33 295.98"
+         opacity="0.880"
+         id="path67" />
+      <path
+         d="M 830.33 486.62 L 1012.77 568.62"
+         opacity="0.880"
+         id="path69" />
+      <path
+         d="M 830.33 295.98 L 1012.77 377.98"
+         opacity="0.880"
+         id="path71" />
+      <path
+         d="M 1131.67 462.02 L 1131.67 271.38"
+         opacity="0.880"
+         id="path73" />
+      <path
+         d="M 1131.67 462.02 L 1012.77 568.62"
+         opacity="0.880"
+         id="path75" />
+      <path
+         d="M 1131.67 271.38 L 1012.77 377.98"
+         opacity="0.880"
+         id="path77" />
+      <path
+         d="M 1012.77 568.62 L 1012.77 377.98"
+         opacity="0.880"
+         id="path79" />
+    </g>
+    <g
+       stroke-width="1.45"
+       id="g107">
+      <path
+         d="M 1193.80 525.55 L 1193.80 422.32"
+         opacity="0.273"
+         id="path83" />
+      <path
+         d="M 1193.80 525.55 L 1129.41 583.27"
+         opacity="0.273"
+         id="path85" />
+      <path
+         d="M 1193.80 525.55 L 1292.59 569.96"
+         opacity="0.273"
+         id="path87" />
+      <path
+         d="M 1193.80 422.32 L 1129.41 480.05"
+         opacity="0.650"
+         id="path89" />
+      <path
+         d="M 1193.80 422.32 L 1292.59 466.73"
+         opacity="0.650"
+         id="path91" />
+      <path
+         d="M 1129.41 583.27 L 1129.41 480.05"
+         opacity="0.650"
+         id="path93" />
+      <path
+         d="M 1129.41 583.27 L 1228.20 627.67"
+         opacity="0.650"
+         id="path95" />
+      <path
+         d="M 1129.41 480.05 L 1228.20 524.45"
+         opacity="0.650"
+         id="path97" />
+      <path
+         d="M 1292.59 569.96 L 1292.59 466.73"
+         opacity="0.650"
+         id="path99" />
+      <path
+         d="M 1292.59 569.96 L 1228.20 627.67"
+         opacity="0.650"
+         id="path101" />
+      <path
+         d="M 1292.59 466.73 L 1228.20 524.45"
+         opacity="0.650"
+         id="path103" />
+      <path
+         d="M 1228.20 627.67 L 1228.20 524.45"
+         opacity="0.650"
+         id="path105" />
+    </g>
+    <g
+       stroke-width="1.2"
+       id="g133">
+      <path
+         d="M 774.84 556.36 L 774.84 489.40"
+         opacity="0.181"
+         id="path109" />
+      <path
+         d="M 774.84 556.36 L 733.08 593.80"
+         opacity="0.181"
+         id="path111" />
+      <path
+         d="M 774.84 556.36 L 838.92 585.16"
+         opacity="0.181"
+         id="path113" />
+      <path
+         d="M 774.84 489.40 L 733.08 526.84"
+         opacity="0.430"
+         id="path115" />
+      <path
+         d="M 774.84 489.40 L 838.92 518.20"
+         opacity="0.430"
+         id="path117" />
+      <path
+         d="M 733.08 593.80 L 733.08 526.84"
+         opacity="0.430"
+         id="path119" />
+      <path
+         d="M 733.08 593.80 L 797.16 622.60"
+         opacity="0.430"
+         id="path121" />
+      <path
+         d="M 733.08 526.84 L 797.16 555.64"
+         opacity="0.430"
+         id="path123" />
+      <path
+         d="M 838.92 585.16 L 838.92 518.20"
+         opacity="0.430"
+         id="path125" />
+      <path
+         d="M 838.92 585.16 L 797.16 622.60"
+         opacity="0.430"
+         id="path127" />
+      <path
+         d="M 838.92 518.20 L 797.16 555.64"
+         opacity="0.430"
+         id="path129" />
+      <path
+         d="M 797.16 622.60 L 797.16 555.64"
+         opacity="0.430"
+         id="path131" />
+    </g>
+  </g>
+</svg>
