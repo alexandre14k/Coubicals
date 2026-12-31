@@ -20,6 +20,10 @@ Offre una suite coerente di applicazioni integrate dedicate alla produttività, 
 Un entorno de escritorio multiplataforma, gratuito y de código abierto, desarrollado en Python y Qt. <br>
 Ofrece un conjunto coherente de aplicaciones integradas destinadas a la productividad, el desarrollo, la creatividad y los contenidos multimedia, dentro de un espacio de trabajo unificado.
 
+<br>
+
+![Coubicals desktop](doc/shots/coubicals.png)
+
 ## License
 
 <!-- coubicals-metadata:start -->
