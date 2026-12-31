@@ -1,4 +1,4 @@
-# Cubes
+# Coubicals
 🇬🇧 <br>
 Is a free and open-source, cross-platform desktop environment developed in Python and Qt. <br>
 It offers a coherent suite of integrated applications designed for productivity, development, creativity, and multimedia, all within a unified workspace.
