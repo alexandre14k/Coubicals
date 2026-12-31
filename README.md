@@ -18,3 +18,12 @@ Offre una suite coerente di applicazioni integrate dedicate alla produttività, 
 🇪🇸 <br>
 Un entorno de escritorio multiplataforma, gratuito y de código abierto, desarrollado en Python y Qt. <br>
 Ofrece un conjunto coherente de aplicaciones integradas destinadas a la productividad, el desarrollo, la creatividad y los contenidos multimedia, dentro de un espacio de trabajo unificado.
+
+## License
+
+This project is licensed under the BSD 3-Clause License - see the LICENSE
+file for details.
+
+Copyright (c) 2026 Alexandre Raduly <alexander14k28@gmail.com>
+
+See [LICENSE](LICENSE) for the license governing this project.
