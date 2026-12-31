@@ -33,7 +33,7 @@ Ofrece un conjunto coherente de aplicaciones integradas destinadas a la producti
 This project's original code is licensed under the BSD 3-Clause License - see the LICENSE
 file for details.
 
-Copyright (c) 2026 Alexandre Raduly &lt;alexander14k28@gmail.com&gt; <alexander14k28@gmail.com>
+Copyright (c) 2026 Alexandre Raduly &lt;alexander14k28@gmail.com&gt;
 
 See [LICENSE](LICENSE) for the license governing this project.
 
