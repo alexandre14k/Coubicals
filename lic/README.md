@@ -3,23 +3,23 @@
 ![Coubicals desktop](/doc/shots/coubicals.png)
 
 🇬🇧 <br>
-Coublicals is a free, open-source, cross-platform desktop environment built with Python and Qt. <br>
+Coubicals is a free, open-source, cross-platform desktop environment built with Python and Qt. <br>
 It lets you build apps using modular cubic forms and offers a unified suite of integrated tools for development, productivity, creativity, and multimedia.
 
 🇫🇷 <br>
-Coublicals est un environnement de bureau libre, open source et multiplateforme développé avec Python et Qt. <br>
+Coubicals est un environnement de bureau libre, open source et multiplateforme développé avec Python et Qt. <br>
 Il permet de créer des applications à l'aide de formes cubiques modulaires et offre une suite unifiée d'outils intégrés pour le développement, la productivité, la créativité et le multimédia.
 
 🇩🇪 <br>
-Coublicals ist eine freie, quelloffene und plattformübergreifende Desktop-Umgebung, die mit Python und Qt entwickelt wurde. <br>
+Coubicals ist eine freie, quelloffene und plattformübergreifende Desktop-Umgebung, die mit Python und Qt entwickelt wurde. <br>
 Sie ermöglicht die Erstellung von Apps mithilfe modularer kubischer Formen und bietet eine einheitliche Suite integrierter Werkzeuge für Entwicklung, Produktivität, Kreativität und Multimedia.
 
 🇮🇹 <br>
-Coublicals è un ambiente desktop gratuito, open source e multipiattaforma sviluppato con Python e Qt. <br>
+Coubicals è un ambiente desktop gratuito, open source e multipiattaforma sviluppato con Python e Qt. <br>
 Consente di creare applicazioni utilizzando forme cubiche modulari e offre una suite unificata di strumenti integrati per lo sviluppo, la produttività, la creatività e la multimedialità.
 
 🇪🇸 <br>
-Coublicals es un entorno de escritorio gratuito, de código abierto y multiplataforma desarrollado con Python y Qt. <br>
+Coubicals es un entorno de escritorio gratuito, de código abierto y multiplataforma desarrollado con Python y Qt. <br>
 Permite crear aplicaciones mediante formas cúbicas modulares y ofrece un conjunto unificado de herramientas integradas para el desarrollo, la productividad, la creatividad y el contenido multimedia.
 
 <br>
