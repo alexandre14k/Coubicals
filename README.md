@@ -1,29 +1,28 @@
 # Coubicals
 
-🇬🇧 <br>
-Is a free and open-source, cross-platform desktop environment developed in Python and Qt. <br>
-It offers a coherent suite of integrated applications designed for productivity, development, creativity, and multimedia, all within a unified workspace.
-
-🇫🇷 <br>
-Est un environnement de bureau multiplateforme, gratuit et open source, développé en Python et Qt. <br>
-Il propose un ensemble cohérent d'applications intégrées destinées à la productivité, au développement, à la création et au multimédia, au sein d'un espace de travail unifié.
-
-🇩🇪 <br>
-Eine kostenlose und quelloffene, plattformübergreifende Desktop-Umgebung, die mit Python und Qt entwickelt wurde. <br>
-Sie bietet eine einheitliche Suite integrierter Anwendungen für Produktivität, Entwicklung, Kreativität und Multimedia in einem gemeinsamen Arbeitsbereich.
-
-🇮🇹 <br>
-Un ambiente desktop multipiattaforma, gratuito e open source, sviluppato in Python e Qt. <br>
-Offre una suite coerente di applicazioni integrate dedicate alla produttività, allo sviluppo, alla creatività e alla multimedialità, all'interno di un ambiente di lavoro unificato.
-
-🇪🇸 <br>
-Un entorno de escritorio multiplataforma, gratuito y de código abierto, desarrollado en Python y Qt. <br>
-Ofrece un conjunto coherente de aplicaciones integradas destinadas a la productividad, el desarrollo, la creatividad y los contenidos multimedia, dentro de un espacio de trabajo unificado.
-
-<br>
-
 ![Coubicals desktop](doc/shots/coubicals.png)
 
+🇬🇧 <br>
+Coublicals is a free, open-source, cross-platform desktop environment built with Python and Qt. <br>
+It lets you build apps using modular cubic forms and offers a unified suite of integrated tools for development, productivity, creativity, and multimedia.
+
+🇫🇷 <br>
+Coublicals est un environnement de bureau libre, open source et multiplateforme développé avec Python et Qt. <br>
+Il permet de créer des applications à l'aide de formes cubiques modulaires et offre une suite unifiée d'outils intégrés pour le développement, la productivité, la créativité et le multimédia.
+
+🇩🇪 <br>
+Coublicals ist eine freie, quelloffene und plattformübergreifende Desktop-Umgebung, die mit Python und Qt entwickelt wurde. <br>
+Sie ermöglicht die Erstellung von Apps mithilfe modularer kubischer Formen und bietet eine einheitliche Suite integrierter Werkzeuge für Entwicklung, Produktivität, Kreativität und Multimedia.
+
+🇮🇹 <br>
+Coublicals è un ambiente desktop gratuito, open source e multipiattaforma sviluppato con Python e Qt. <br>
+Consente di creare applicazioni utilizzando forme cubiche modulari e offre una suite unificata di strumenti integrati per lo sviluppo, la produttività, la creatività e la multimedialità.
+
+🇪🇸 <br>
+Coublicals es un entorno de escritorio gratuito, de código abierto y multiplataforma desarrollado con Python y Qt. <br>
+Permite crear aplicaciones mediante formas cúbicas modulares y ofrece un conjunto unificado de herramientas integradas para el desarrollo, la productividad, la creatividad y el contenido multimedia.
+
+<br>
 
 ![Visitors](https://api.visitorbadge.io/api/VisitorHit?user=alexandre14k&repo=https://github.com/alexandre14k/Coubicals&label=Views&labelColor=%23555555&countColor=%23007EC6)
 
